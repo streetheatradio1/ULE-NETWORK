@@ -1,0 +1,4 @@
+ULE NETWORK source project prepared for Underrated Legends Entertainment LLC.
+Third-party dependencies remain subject to their respective licenses.
+You are responsible for securing all content distribution, music, film, broadcast,
+trademark, and provider rights before making content available to viewers.
